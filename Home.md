@@ -35,6 +35,8 @@ Es gibt auch andere gute Tutorials.
 Lest euch das durch (nur die Seite): https://github.com/lms-org/LMS
 
 ### Schritt 7:
+Installiert euch: https://github.com/lms-org/lms_tools
+
 https://github.com/lms-org/config_tutorial
 
 Um es spannend zu machen hier noch ein paar Aufgaben für die Strebsamen :)
