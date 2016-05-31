@@ -37,8 +37,9 @@ Lest euch das durch (nur die Seite): https://github.com/lms-org/LMS
 ### Schritt 7:
 Installiert euch: https://github.com/lms-org/lms_tools
 
-https://github.com/lms-org/config_tutorial
+Danach macht dieses Tutorial: https://github.com/lms-org/config_tutorial
 
+### Nun eine letzte Aufgabe:
 Um es spannend zu machen hier noch ein paar Aufgaben für die Strebsamen :)
  * Ihr erstellt ein config-repo mit einer Library und einem Modul.
   * Das Modul ruft in der Library eine Funktion auf die ausgibt "Ich lebe".
